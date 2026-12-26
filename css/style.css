@@ -1,5 +1,5 @@
 #first {
-    background-image: url("/images/top-view-online-shopping-concept-with-credit-card-cart-computer-isolated-yellow-background_400481-423.avif");
+    background-image: url("../images/top-view-online-shopping-concept-with-credit-card-cart-computer-isolated-yellow-background_400481-423.avif");
     background-position: center;
     background-size: cover;
     height: 450px;
@@ -117,7 +117,7 @@ text-align: center;
 
 
 #banner{
-    background-image: url("/images/mobile\ banner.jpg");
+    background-image: url("../images/mobile\ banner.jpg");
     background-position: center;
     background-size: cover;
     height: 450px;
@@ -165,7 +165,7 @@ text-align: center;
 /*laptap*/
 
 #bannerl{
-     background-image: url("/images/best-lenovo-india-laptops-under-70000-june-2026-picks-banner-202606.webp");
+     background-image: url("../images/best-lenovo-india-laptops-under-70000-june-2026-picks-banner-202606.webp");
     background-position: center;
     background-size: cover;
     height: 450px;
@@ -210,7 +210,7 @@ text-align: center;
 
 /*tv* id same*/
 #bannert{
-      background-image: url("/images/sony-a80k.avif");
+      background-image: url("../images/sony-a80k.avif");
     background-position: center;
     background-size: cover;
     height: 450px;
@@ -225,7 +225,7 @@ text-align: center;
 }
 
 #bannerh{
-    background-image: url("/images/design-small.jpg");
+    background-image: url("../images/design-small.jpg");
     background-position: center;
     background-size: cover;
     height: 450px;
