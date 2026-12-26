@@ -1,0 +1,401 @@
+#first {
+    background-image: url("/images/top-view-online-shopping-concept-with-credit-card-cart-computer-isolated-yellow-background_400481-423.avif");
+    background-position: center;
+    background-size: cover;
+    height: 450px;
+    padding: 55px 80px;
+}
+#first h3{
+    font-size: 30px;
+}
+#first p{
+    font-size: 30px;
+}
+.shp {
+    padding: 30px;
+    
+}
+.shp button{
+    padding: 25px;
+    text-align: center;
+    font-size: 18px;
+    font-weight: 500;
+    border-radius: 10px;
+    width: 170px;
+}
+
+
+body {
+    background-color: black;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+header,
+footer {
+    background-color: #222;
+    padding: 15px;
+}
+
+a {
+    color: #ffd54f;
+}
+
+#search-box,
+#welcome {
+    padding: 15px;
+}
+
+#welcome {
+    background-color: #222;
+    margin: 15px;
+}
+
+#categories {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    padding: 15px;
+}
+
+#categories a {
+    background-color: #222;
+    padding: 10px;
+    box-shadow: 0 3px 6px #555;
+}
+
+#home-nav {
+    background-color: darkslategray;
+    padding: 10px;
+}
+
+#home-nav a {
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+}
+
+#home-nav a:hover {
+    color: gold;
+}
+
+
+
+#search-box {
+    background-color: darkslategray;
+    display: inline-block;
+    padding: 20px;
+    margin: 10px;
+    border-radius: 5px;
+    display: block;
+text-align: center;
+}
+
+#searchBox {
+    width: 600px;
+    padding: 8px;
+    border: 1px solid gray;
+    border-radius: 4px;
+   
+    
+}
+
+#search-box button {
+    background-color: gold;
+    color: black;
+    padding: 9px;
+    border: none;
+    border-radius: 4px;
+}
+
+#search-box button:hover {
+    background-color: orange;
+    cursor: pointer;
+}
+
+/* mobile*/
+
+
+#banner{
+    background-image: url("/images/mobile\ banner.jpg");
+    background-position: center;
+    background-size: cover;
+    height: 450px;
+    padding: 50px;
+}
+#banner button{
+    padding: 20px;
+    border-radius: 20px;
+    font-weight: 600px;
+    
+}
+
+#type {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    padding: 15px;
+}
+
+#type > div {
+    background-color: darkslategray;
+    color: white;
+    width: 250px;
+    padding: 15px;
+    border-radius: 8px;
+    box-shadow: 0 3px 6px gray;
+}
+
+#type img {
+    max-width: 100%;
+    height: 180px;
+    object-fit: contain;
+}
+
+#type > div:hover {
+    background-color: slategray;
+    box-shadow: 0 6px 12px gray;
+}
+
+#type button:hover {
+    background-color: orange;
+    cursor: pointer;
+}
+
+/*laptap*/
+
+#bannerl{
+     background-image: url("/images/best-lenovo-india-laptops-under-70000-june-2026-picks-banner-202606.webp");
+    background-position: center;
+    background-size: cover;
+    height: 450px;
+    padding: 50px;
+}
+#bannerl button{
+     padding: 20px;
+    border-radius: 20px;
+    font-weight: 600px;    
+}
+#product {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    padding: 15px;
+}
+
+#product > div {
+    background-color: darkslategray;
+    color: white;
+    width: 250px;
+    padding: 15px;
+    border-radius: 8px;
+    box-shadow: 0 3px 6px gray;
+}
+
+#product > div:hover {
+    background-color: slategray;
+    box-shadow: 0 6px 12px gray;
+}
+
+#product img {
+    max-width: 100%;
+    height: 180px;
+    object-fit: contain;
+}
+
+#product button:hover {
+    background-color: orange;
+    cursor: pointer;
+}
+
+/*tv* id same*/
+#bannert{
+      background-image: url("/images/sony-a80k.avif");
+    background-position: center;
+    background-size: cover;
+    height: 450px;
+    padding: 50px;
+
+}
+#bannert button{
+     padding: 20px;
+    border-radius: 20px;
+    font-weight: 600px; 
+
+}
+
+#bannerh{
+    background-image: url("/images/design-small.jpg");
+    background-position: center;
+    background-size: cover;
+    height: 450px;
+    padding: 50px;
+
+}
+#bannerh button{
+     padding: 20px;
+    border-radius: 20px;
+    font-weight: 600px; 
+
+}
+
+
+#type button,
+#product button {
+    background-color: gold;
+    color: black;
+    padding: 10px;
+    margin: 5px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+#type button:hover,
+#product button:hover {
+    background-color: orange;
+}
+
+
+#menu-page > section {
+    background-color: darkslategray;
+    color: white;
+    padding: 15px;
+    margin: 15px;
+    border-radius: 8px;
+    box-shadow: 0 3px 6px gray;
+}
+
+#menu-page > section a {
+    display: inline-block;
+    background-color: gold;
+    color: black;
+    padding: 8px 12px;
+    border-radius: 5px;
+}
+
+#menu-page > section a:hover {
+    background-color: orange;
+}
+
+
+#contact-page {
+    background-color: darkslategray;
+    color: white;
+    max-width: 600px;
+    margin: 20px auto;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 3px 6px gray;
+}
+
+#contact-page input,
+#contact-page textarea {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 10px;
+    margin-top: 5px;
+    border: 1px solid gray;
+    border-radius: 5px;
+}
+
+#contact-page button:hover {
+    background-color: orange;
+    cursor: pointer;
+     padding: 10px 18px;
+      border-radius: 5px;
+}
+
+main > section {
+    background-color: darkslategray;
+    color: white;
+    margin: 15px;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 3px 6px gray;
+}
+
+main iframe {
+    max-width: 100%;
+}
+
+#cartItems > section {
+    background-color: darkslategray;
+    color: white;
+    margin: 15px 0;
+    padding: 15px;
+    border-radius: 8px;
+    box-shadow: 0 3px 6px gray;
+}
+
+main > button {
+    background-color: gold;
+    color: black;
+    padding: 10px 18px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+main > button:hover {
+    background-color: orange;
+}
+
+
+
+#signup-form {
+    background-color: darkslategray;
+    color: white;
+    width: 400px;
+    margin: 40px auto;
+    padding: 40px;
+    border-radius: 8px;
+    box-shadow: 0 3px 6px gray;
+}
+
+#signup-form input {
+    width: 100%;
+    box-sizing: border-box;
+    margin: 8px 0;
+    padding: 8px;
+}
+
+#signup-form input[type="submit"] {
+    background-color: gold;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+#signup-form input[type="submit"]:hover {
+    background-color: orange;
+}
+
+
+#create-form {
+    background-color: darkslategray;
+    color: white;
+    width: 500px;
+    margin: 40px auto;
+    padding: 40px;
+    border-radius: 8px;
+    box-shadow: 0 3px 6px gray;
+}
+
+#create-form input {
+    width: 100%;
+    box-sizing: border-box;
+    margin: 8px 0;
+    padding: 8px;
+}
+
+#create-form input[type="submit"] {
+    background-color: gold;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+#create-form input[type="submit"]:hover {
+    background-color: orange;
+}
